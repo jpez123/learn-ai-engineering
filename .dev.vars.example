@@ -2,3 +2,5 @@
 # cp .dev.vars.example .dev.vars
 
 ANTHROPIC_API_KEY=your-anthropic-api-key-here
+BRAINTRUST_API_KEY=your-braintrust-api-key-here
+BRAINTRUST_DEBUG_LOG_LEVEL=error

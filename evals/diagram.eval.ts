@@ -26,7 +26,7 @@ Eval('Diagram Agent', {
 	task: async (tc) => {
 		const result = await runAgent({
 			model: openai('gpt-5.4-mini'),
-			messages: buildMessages(testCases),
+			messages: buildMessages(tc),
 		});
 		return { text: result.text, elements: result.elements };
 	},
